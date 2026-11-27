@@ -10,3 +10,4 @@ alias grep='grep --color=auto'
 alias ff='clear && fastfetch'
 PS1='[\u@\h \W]\$ '
 fastfetch
+export PATH="$PATH:$HOME/.local/bin"
